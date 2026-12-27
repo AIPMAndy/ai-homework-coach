@@ -1,6 +1,8 @@
 # 孩子写作业总想问 AI，家长怎么帮他自己想？
 
-[Andy](https://github.com/AIPMAndy) · [星觉教育 AwakeEDU](https://game.a6no1.cn/kids/)　·　家庭 AI 小研究 03　·　[四页打印版](family.pdf)
+[Andy](https://github.com/AIPMAndy) · [星觉教育官网 · AwakeEDU](https://kid.a6no1.cn/)　·　家庭 AI 小研究 03　·　[四页打印版](family.pdf)
+
+[在星觉教育在线阅读本篇](https://kid.a6no1.cn/guides/ai-homework-coach/) · [全部 7 篇家长教程](https://kid.a6no1.cn/guides/)
 
 先把题留给孩子。家长可以提前拿一道**和真实作业无关的练习题**试一下 AI，看它能否只问一个问题，把下一步留给孩子。若它连算式和答案一起给了，先别把整屏递过去。
 
